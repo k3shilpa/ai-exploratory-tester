@@ -1,0 +1,18 @@
+{
+	"Args": [
+		"run",
+		"--log-level",
+		"info"
+	],
+	"FailedItems": [
+		"specs\\all_tests.spec:6",
+		"specs\\all_tests.spec:15",
+		"specs\\all_tests.spec:31",
+		"specs\\all_tests.spec:48",
+		"specs\\all_tests.spec:23",
+		"specs\\all_tests.spec:40",
+		"specs\\all_tests.spec:55",
+		"specs\\all_tests.spec:62",
+		"specs\\all_tests.spec:115"
+	]
+}

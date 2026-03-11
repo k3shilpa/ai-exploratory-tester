@@ -1,0 +1,27 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Data (generated)
+data/extracted/
+data/testcases/
+data/rag_knowledge/
+data/results/
+
+# Gauge
+gauge_project/specs/
+gauge_project/step_impl/step_impl.py
+gauge_project/step_impl/hooks.py
+gauge_project/reports/
+gauge_project/logs/
+
+# OS
+.DS_Store
+Thumbs.db

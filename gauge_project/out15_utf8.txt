@@ -1,0 +1,834 @@
+﻿Python: 3.13.6
+# Accessibility Tests
+  ## Setup	 P
+  ## Keyboard Accessibility for Calculate Button	 P P F
+        Failed Step: Perform "press" on "enter"
+        Specification: specs\accessibility_tests.spec:15
+        Error Message: Page.click: Timeout 30000ms exceeded.
+        Call log:
+          - waiting for locator("text=\"enter\", [aria-label=\"enter\"], [placeholder=\"enter\"], [name=\"enter\"], [id=\"enter\"], [title=\"enter\"]")
+        
+        Stacktrace: 
+        Traceback (most recent call last):
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\executor.py", line 35, in execute_method
+            step.impl(*params)
+            ~~~~~~~~~^^^^^^^^^
+          File "D:\ai-exploratory-tester\gauge_project\step_impl\step_impl.py", line 290, in perform_action_no_value
+            _page.click(selector)
+            ~~~~~~~~~~~^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 9962, in click
+            self._sync(
+            ~~~~~~~~~~^
+                self._impl_obj.click(
+                ^^^^^^^^^^^^^^^^^^^^^
+            ...<11 lines>...
+                )
+                ^
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+            return task.result()
+                   ~~~~~~~~~~~^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_page.py", line 854, in click
+            return await self._main_frame._click(**locals_to_params(locals()))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_frame.py", line 566, in _click
+            await self._channel.send("click", self._timeout, locals_to_params(locals()))
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+            return await self._connection.wrap_api_call(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            ...<3 lines>...
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+            raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+        playwright._impl._errors.TimeoutError: Page.click: Timeout 30000ms exceeded.
+        Call log:
+          - waiting for locator("text=\"enter\", [aria-label=\"enter\"], [placeholder=\"enter\"], [name=\"enter\"], [id=\"enter\"], [title=\"enter\"]")
+        
+        
+  ## Keyboard Accessibility for Sign In Button	 P F
+        Failed Step: Perform "focus" on "input[type='submit'][value=' Sign In ']"
+        Specification: specs\accessibility_tests.spec:23
+        Error Message: Page.focus: Timeout 30000ms exceeded.
+        Call log:
+          - waiting for locator("input[type='submit'][value=' Sign In ']")
+        
+        Stacktrace: 
+        Traceback (most recent call last):
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\executor.py", line 35, in execute_method
+            step.impl(*params)
+            ~~~~~~~~~^^^^^^^^^
+          File "D:\ai-exploratory-tester\gauge_project\step_impl\step_impl.py", line 286, in perform_action_no_value
+            _page.focus(selector)
+            ~~~~~~~~~~~^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 10763, in focus
+            self._sync(
+            ~~~~~~~~~~^
+                self._impl_obj.focus(selector=selector, strict=strict, timeout=timeout)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+            return task.result()
+                   ~~~~~~~~~~~^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_page.py", line 971, in focus
+            return await self._main_frame.focus(**locals_to_params(locals()))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_frame.py", line 700, in focus
+            await self._channel.send("focus", self._timeout, locals_to_params(locals()))
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+            return await self._connection.wrap_api_call(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            ...<3 lines>...
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+            raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+        playwright._impl._errors.TimeoutError: Page.focus: Timeout 30000ms exceeded.
+        Call log:
+          - waiting for locator("input[type='submit'][value=' Sign In ']")
+        
+        
+
+# Button Tests
+  ## Setup	 P
+  ## Click Calculate Button	 P P P
+
+    Error Message: [Errno 2] No such file or directory: './reports/screenshots/scenario_https:__www.calculator.net_mortgage-calculator.html?chouseprice=400%2C000&cdownpayment=20&cdownpaymentunit=p&cloanterm=30&cinterestrate=6.25&cstartmonth=3&cstartyear=2026&caddoptional=1&cpropertytaxes=1.2&cpropertytaxesunit=p&chomeins=1%2C500&chomeinsunit=d&cpmi=0&cpmiunit=d&choa=0&choaunit=d&cothercost=4%2C000&cothercostunit=d&cmop=0&cptinc=0&chiinc=0&choainc=0&cocinc=0&cexma=0&cexmsm=3&cexmsy=2026&cexya=0&cexysm=3&cexysy=2026&cexoa=0&cexosm=3&cexosy=2026&caot=0&xa1=0&xm1=3&xy1=2026&xa2=0&xm2=3&xy2=2026&xa3=0&xm3=3&xy3=2026&xa4=0&xm4=3&xy4=2026&xa5=0&xm5=3&xy5=2026&xa6=0&xm6=3&xy6=2026&xa7=0&xm7=3&xy7=2026&xa8=0&xm8=3&xy8=2026&xa9=0&xm9=3&xy9=2026&xa10=0&xm10=3&xy10=2026&csbw=1&printit=0&x=Calculate.png'
+    Stacktrace: 
+    Traceback (most recent call last):
+      File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\executor.py", line 35, in execute_method
+        step.impl(*params)
+        ~~~~~~~~~^^^^^^^^^
+      File "D:\ai-exploratory-tester\gauge_project\step_impl\step_impl.py", line 63, in after_scenario_hook
+        _page.screenshot(path=f"./reports/screenshots/scenario_{_page.url.replace('/', '_')}.png")
+        ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 9819, in screenshot
+        self._sync(
+        ~~~~~~~~~~^
+            self._impl_obj.screenshot(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+        ...<13 lines>...
+            )
+            ^
+        )
+        ^
+      File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+        return task.result()
+               ~~~~~~~~~~~^^
+      File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_page.py", line 820, in screenshot
+        await async_writefile(path, decoded_binary)
+      File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_helper.py", line 526, in async_writefile
+        await loop.run_in_executor(None, inner)
+      File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\thread.py", line 59, in run
+        result = self.fn(*self.args, **self.kwargs)
+      File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_helper.py", line 522, in inner
+        with open(file, "w" if isinstance(data, str) else "wb") as fh:
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    FileNotFoundError: [Errno 2] No such file or directory: './reports/screenshots/scenario_https:__www.calculator.net_mortgage-calculator.html?chouseprice=400%2C000&cdownpayment=20&cdownpaymentunit=p&cloanterm=30&cinterestrate=6.25&cstartmonth=3&cstartyear=2026&caddoptional=1&cpropertytaxes=1.2&cpropertytaxesunit=p&chomeins=1%2C500&chomeinsunit=d&cpmi=0&cpmiunit=d&choa=0&choaunit=d&cothercost=4%2C000&cothercostunit=d&cmop=0&cptinc=0&chiinc=0&choainc=0&cocinc=0&cexma=0&cexmsm=3&cexmsy=2026&cexya=0&cexysm=3&cexysy=2026&cexoa=0&cexosm=3&cexosy=2026&caot=0&xa1=0&xm1=3&xy1=2026&xa2=0&xm2=3&xy2=2026&xa3=0&xm3=3&xy3=2026&xa4=0&xm4=3&xy4=2026&xa5=0&xm5=3&xy5=2026&xa6=0&xm6=3&xy6=2026&xa7=0&xm7=3&xy7=2026&xa8=0&xm8=3&xy8=2026&xa9=0&xm9=3&xy9=2026&xa10=0&xm10=3&xy10=2026&csbw=1&printit=0&x=Calculate.png'
+    
+  ## Click Sign In Button	 P F
+        Failed Step: Click on "input[type='submit'][value=' Sign In ']"
+        Specification: specs\button_tests.spec:22
+        Error Message: Page.wait_for_selector: Timeout 10000ms exceeded.
+        Call log:
+          - waiting for locator("input[type='submit'][value=' Sign In ']") to be visible
+        
+        Stacktrace: 
+        Traceback (most recent call last):
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\executor.py", line 35, in execute_method
+            step.impl(*params)
+            ~~~~~~~~~^^^^^^^^^
+          File "D:\ai-exploratory-tester\gauge_project\step_impl\step_impl.py", line 139, in click_on
+            _page.wait_for_selector(selector, timeout=10000)
+            ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 8217, in wait_for_selector
+            self._sync(
+            ~~~~~~~~~~^
+                self._impl_obj.wait_for_selector(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    selector=selector, timeout=timeout, state=state, strict=strict
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                )
+                ^
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+            return task.result()
+                   ~~~~~~~~~~~^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_page.py", line 419, in wait_for_selector
+            return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_frame.py", line 369, in wait_for_selector
+            await self._channel.send(
+                "waitForSelector", self._timeout, locals_to_params(locals())
+            )
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+            return await self._connection.wrap_api_call(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            ...<3 lines>...
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+            raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+        playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 10000ms exceeded.
+        Call log:
+          - waiting for locator("input[type='submit'][value=' Sign In ']") to be visible
+        
+        
+  ## Click Clear Button	 P P P P
+  ## Verify Calculate Button is Visible and Enabled	 P P
+  ## Verify Sign In Button is Visible and Enabled	 F
+        Failed Step: Navigate to "https://www.calculator.net/my-account/sign-in.php"
+        Specification: specs\button_tests.spec:45
+        Error Message: Page.goto: Timeout 30000ms exceeded.
+        Call log:
+          - navigating to "https://www.calculator.net/my-account/sign-in.php", waiting until "networkidle"
+        
+        Stacktrace: 
+        Traceback (most recent call last):
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\executor.py", line 35, in execute_method
+            step.impl(*params)
+            ~~~~~~~~~^^^^^^^^^
+          File "D:\ai-exploratory-tester\gauge_project\step_impl\step_impl.py", line 132, in navigate_to
+            _page.goto(resolved, wait_until="networkidle", timeout=30000)
+            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 9054, in goto
+            self._sync(
+            ~~~~~~~~~~^
+                self._impl_obj.goto(
+                ^^^^^^^^^^^^^^^^^^^^
+                    url=url, timeout=timeout, waitUntil=wait_until, referer=referer
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                )
+                ^
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+            return task.result()
+                   ~~~~~~~~~~~^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_page.py", line 552, in goto
+            return await self._main_frame.goto(**locals_to_params(locals()))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_frame.py", line 153, in goto
+            await self._channel.send(
+                "goto", self._navigation_timeout, locals_to_params(locals())
+            )
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+            return await self._connection.wrap_api_call(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            ...<3 lines>...
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+            raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+        playwright._impl._errors.TimeoutError: Page.goto: Timeout 30000ms exceeded.
+        Call log:
+          - navigating to "https://www.calculator.net/my-account/sign-in.php", waiting until "networkidle"
+        
+        
+  ## Verify Clear Button is Visible and Enabled	 P P
+  ## Double-Click Prevention for Calculate Button	 P F
+        Failed Step: Click on "input[type='submit'][value='Calculate']"
+        Specification: specs\button_tests.spec:60
+        Error Message: Timeout 30000ms exceeded.
+        =========================== logs ===========================
+        "load" event fired
+        ============================================================
+        Stacktrace: 
+        Traceback (most recent call last):
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\executor.py", line 35, in execute_method
+            step.impl(*params)
+            ~~~~~~~~~^^^^^^^^^
+          File "D:\ai-exploratory-tester\gauge_project\step_impl\step_impl.py", line 141, in click_on
+            _page.wait_for_load_state("networkidle")
+            ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 9152, in wait_for_load_state
+            self._sync(self._impl_obj.wait_for_load_state(state=state, timeout=timeout))
+            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+            return task.result()
+                   ~~~~~~~~~~~^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_page.py", line 572, in wait_for_load_state
+            return await self._main_frame.wait_for_load_state(**locals_to_params(locals()))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_frame.py", line 273, in wait_for_load_state
+            return await self._wait_for_load_state_impl(state, timeout)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_frame.py", line 301, in _wait_for_load_state_impl
+            await waiter.result()
+        playwright._impl._errors.TimeoutError: Timeout 30000ms exceeded.
+        =========================== logs ===========================
+        "load" event fired
+        ============================================================
+        
+
+    Error Message: [Errno 2] No such file or directory: './reports/screenshots/scenario_https:__www.calculator.net_mortgage-calculator.html?chouseprice=400%2C000&cdownpayment=20&cdownpaymentunit=p&cloanterm=30&cinterestrate=6.25&cstartmonth=3&cstartyear=2026&caddoptional=1&cpropertytaxes=1.2&cpropertytaxesunit=p&chomeins=1%2C500&chomeinsunit=d&cpmi=0&cpmiunit=d&choa=0&choaunit=d&cothercost=4%2C000&cothercostunit=d&cmop=0&cptinc=0&chiinc=0&choainc=0&cocinc=0&cexma=0&cexmsm=3&cexmsy=2026&cexya=0&cexysm=3&cexysy=2026&cexoa=0&cexosm=3&cexosy=2026&caot=0&xa1=0&xm1=3&xy1=2026&xa2=0&xm2=3&xy2=2026&xa3=0&xm3=3&xy3=2026&xa4=0&xm4=3&xy4=2026&xa5=0&xm5=3&xy5=2026&xa6=0&xm6=3&xy6=2026&xa7=0&xm7=3&xy7=2026&xa8=0&xm8=3&xy8=2026&xa9=0&xm9=3&xy9=2026&xa10=0&xm10=3&xy10=2026&csbw=1&printit=0&x=Calculate.png'
+    Stacktrace: 
+    Traceback (most recent call last):
+      File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\executor.py", line 35, in execute_method
+        step.impl(*params)
+        ~~~~~~~~~^^^^^^^^^
+      File "D:\ai-exploratory-tester\gauge_project\step_impl\step_impl.py", line 63, in after_scenario_hook
+        _page.screenshot(path=f"./reports/screenshots/scenario_{_page.url.replace('/', '_')}.png")
+        ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 9819, in screenshot
+        self._sync(
+        ~~~~~~~~~~^
+            self._impl_obj.screenshot(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+        ...<13 lines>...
+            )
+            ^
+        )
+        ^
+      File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+        return task.result()
+               ~~~~~~~~~~~^^
+      File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_page.py", line 820, in screenshot
+        await async_writefile(path, decoded_binary)
+      File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_helper.py", line 526, in async_writefile
+        await loop.run_in_executor(None, inner)
+      File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\thread.py", line 59, in run
+        result = self.fn(*self.args, **self.kwargs)
+      File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_helper.py", line 522, in inner
+        with open(file, "w" if isinstance(data, str) else "wb") as fh:
+             ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    FileNotFoundError: [Errno 2] No such file or directory: './reports/screenshots/scenario_https:__www.calculator.net_mortgage-calculator.html?chouseprice=400%2C000&cdownpayment=20&cdownpaymentunit=p&cloanterm=30&cinterestrate=6.25&cstartmonth=3&cstartyear=2026&caddoptional=1&cpropertytaxes=1.2&cpropertytaxesunit=p&chomeins=1%2C500&chomeinsunit=d&cpmi=0&cpmiunit=d&choa=0&choaunit=d&cothercost=4%2C000&cothercostunit=d&cmop=0&cptinc=0&chiinc=0&choainc=0&cocinc=0&cexma=0&cexmsm=3&cexmsy=2026&cexya=0&cexysm=3&cexysy=2026&cexoa=0&cexosm=3&cexosy=2026&caot=0&xa1=0&xm1=3&xy1=2026&xa2=0&xm2=3&xy2=2026&xa3=0&xm3=3&xy3=2026&xa4=0&xm4=3&xy4=2026&xa5=0&xm5=3&xy5=2026&xa6=0&xm6=3&xy6=2026&xa7=0&xm7=3&xy7=2026&xa8=0&xm8=3&xy8=2026&xa9=0&xm9=3&xy9=2026&xa10=0&xm10=3&xy10=2026&csbw=1&printit=0&x=Calculate.png'
+    
+  ## Double-Click Prevention for Sign In Button	 P F
+        Failed Step: Click on "input[type='submit'][value=' Sign In ']"
+        Specification: specs\button_tests.spec:69
+        Error Message: Page.wait_for_selector: Timeout 10000ms exceeded.
+        Call log:
+          - waiting for locator("input[type='submit'][value=' Sign In ']") to be visible
+        
+        Stacktrace: 
+        Traceback (most recent call last):
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\executor.py", line 35, in execute_method
+            step.impl(*params)
+            ~~~~~~~~~^^^^^^^^^
+          File "D:\ai-exploratory-tester\gauge_project\step_impl\step_impl.py", line 139, in click_on
+            _page.wait_for_selector(selector, timeout=10000)
+            ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 8217, in wait_for_selector
+            self._sync(
+            ~~~~~~~~~~^
+                self._impl_obj.wait_for_selector(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    selector=selector, timeout=timeout, state=state, strict=strict
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                )
+                ^
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+            return task.result()
+                   ~~~~~~~~~~~^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_page.py", line 419, in wait_for_selector
+            return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_frame.py", line 369, in wait_for_selector
+            await self._channel.send(
+                "waitForSelector", self._timeout, locals_to_params(locals())
+            )
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+            return await self._connection.wrap_api_call(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            ...<3 lines>...
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+            raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+        playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 10000ms exceeded.
+        Call log:
+          - waiting for locator("input[type='submit'][value=' Sign In ']") to be visible
+        
+        
+  ## Double-Click Prevention for Clear Button	 P P F
+        Failed Step: Click on "input[type='reset'][value='Clear']"
+        Specification: specs\button_tests.spec:79
+        Error Message: Timeout 30000ms exceeded.
+        Stacktrace: 
+        Traceback (most recent call last):
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\executor.py", line 35, in execute_method
+            step.impl(*params)
+            ~~~~~~~~~^^^^^^^^^
+          File "D:\ai-exploratory-tester\gauge_project\step_impl\step_impl.py", line 141, in click_on
+            _page.wait_for_load_state("networkidle")
+            ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 9152, in wait_for_load_state
+            self._sync(self._impl_obj.wait_for_load_state(state=state, timeout=timeout))
+            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+            return task.result()
+                   ~~~~~~~~~~~^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_page.py", line 572, in wait_for_load_state
+            return await self._main_frame.wait_for_load_state(**locals_to_params(locals()))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_frame.py", line 273, in wait_for_load_state
+            return await self._wait_for_load_state_impl(state, timeout)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_frame.py", line 301, in _wait_for_load_state_impl
+            await waiter.result()
+        playwright._impl._errors.TimeoutError: Timeout 30000ms exceeded.
+        
+
+# Buttons Tests
+  ## Setup	 P
+  ## Verify Sign In button click	 P F
+        Failed Step: Click on "#Sign_In"
+        Specification: specs\buttons_tests.spec:14
+        Error Message: Page.wait_for_selector: Timeout 10000ms exceeded.
+        Call log:
+          - waiting for locator("#Sign_In") to be visible
+        
+        Stacktrace: 
+        Traceback (most recent call last):
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\executor.py", line 35, in execute_method
+            step.impl(*params)
+            ~~~~~~~~~^^^^^^^^^
+          File "D:\ai-exploratory-tester\gauge_project\step_impl\step_impl.py", line 139, in click_on
+            _page.wait_for_selector(selector, timeout=10000)
+            ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 8217, in wait_for_selector
+            self._sync(
+            ~~~~~~~~~~^
+                self._impl_obj.wait_for_selector(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    selector=selector, timeout=timeout, state=state, strict=strict
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                )
+                ^
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+            return task.result()
+                   ~~~~~~~~~~~^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_page.py", line 419, in wait_for_selector
+            return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_frame.py", line 369, in wait_for_selector
+            await self._channel.send(
+                "waitForSelector", self._timeout, locals_to_params(locals())
+            )
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+            return await self._connection.wrap_api_call(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            ...<3 lines>...
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+            raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+        playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 10000ms exceeded.
+        Call log:
+          - waiting for locator("#Sign_In") to be visible
+        
+        
+  ## Verify Clear button click	 P F
+        Failed Step: Click on "#Clear"
+        Specification: specs\buttons_tests.spec:23
+        Error Message: Page.wait_for_selector: Timeout 10000ms exceeded.
+        Call log:
+          - waiting for locator("#Clear") to be visible
+        
+        Stacktrace: 
+        Traceback (most recent call last):
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\executor.py", line 35, in execute_method
+            step.impl(*params)
+            ~~~~~~~~~^^^^^^^^^
+          File "D:\ai-exploratory-tester\gauge_project\step_impl\step_impl.py", line 139, in click_on
+            _page.wait_for_selector(selector, timeout=10000)
+            ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 8217, in wait_for_selector
+            self._sync(
+            ~~~~~~~~~~^
+                self._impl_obj.wait_for_selector(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    selector=selector, timeout=timeout, state=state, strict=strict
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                )
+                ^
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+            return task.result()
+                   ~~~~~~~~~~~^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_page.py", line 419, in wait_for_selector
+            return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_frame.py", line 369, in wait_for_selector
+            await self._channel.send(
+                "waitForSelector", self._timeout, locals_to_params(locals())
+            )
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+            return await self._connection.wrap_api_call(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            ...<3 lines>...
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+            raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+        playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 10000ms exceeded.
+        Call log:
+          - waiting for locator("#Clear") to be visible
+        
+        
+  ## Verify Calculate button click	 P F
+        Failed Step: Click on "#Calculate"
+        Specification: specs\buttons_tests.spec:32
+        Error Message: Page.wait_for_selector: Timeout 10000ms exceeded.
+        Call log:
+          - waiting for locator("#Calculate") to be visible
+        
+        Stacktrace: 
+        Traceback (most recent call last):
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\executor.py", line 35, in execute_method
+            step.impl(*params)
+            ~~~~~~~~~^^^^^^^^^
+          File "D:\ai-exploratory-tester\gauge_project\step_impl\step_impl.py", line 139, in click_on
+            _page.wait_for_selector(selector, timeout=10000)
+            ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 8217, in wait_for_selector
+            self._sync(
+            ~~~~~~~~~~^
+                self._impl_obj.wait_for_selector(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    selector=selector, timeout=timeout, state=state, strict=strict
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                )
+                ^
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+            return task.result()
+                   ~~~~~~~~~~~^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_page.py", line 419, in wait_for_selector
+            return await self._main_frame.wait_for_selector(**locals_to_params(locals()))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_frame.py", line 369, in wait_for_selector
+            await self._channel.send(
+                "waitForSelector", self._timeout, locals_to_params(locals())
+            )
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+            return await self._connection.wrap_api_call(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            ...<3 lines>...
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+            raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+        playwright._impl._errors.TimeoutError: Page.wait_for_selector: Timeout 10000ms exceeded.
+        Call log:
+          - waiting for locator("#Calculate") to be visible
+        
+        
+  ## Verify Sign In button is visible and enabled	 P F
+        Failed Step: Perform "verify" on "visible" with value "true"
+        Specification: specs\buttons_tests.spec:41
+        Error Message: Page.evaluate: TypeError: Cannot read properties of null (reading 'verify')
+            at eval (eval at evaluate (:290:30), <anonymous>:1:10)
+            at UtilityScript.evaluate (<anonymous>:297:18)
+            at UtilityScript.<anonymous> (<anonymous>:1:44)
+        Stacktrace: 
+        Traceback (most recent call last):
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\executor.py", line 35, in execute_method
+            step.impl(*params)
+            ~~~~~~~~~^^^^^^^^^
+          File "D:\ai-exploratory-tester\gauge_project\step_impl\step_impl.py", line 277, in perform_action
+            _page.evaluate(f"el => el.{action}()", _page.query_selector(selector))
+            ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 8566, in evaluate
+            self._sync(
+            ~~~~~~~~~~^
+                self._impl_obj.evaluate(expression=expression, arg=mapping.to_impl(arg))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+            return task.result()
+                   ~~~~~~~~~~~^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_page.py", line 464, in evaluate
+            return await self._main_frame.evaluate(expression, arg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_frame.py", line 320, in evaluate
+            await self._channel.send(
+            ...<6 lines>...
+            )
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+            return await self._connection.wrap_api_call(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            ...<3 lines>...
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+            raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+        playwright._impl._errors.Error: Page.evaluate: TypeError: Cannot read properties of null (reading 'verify')
+            at eval (eval at evaluate (:290:30), <anonymous>:1:10)
+            at UtilityScript.evaluate (<anonymous>:297:18)
+            at UtilityScript.<anonymous> (<anonymous>:1:44)
+        
+  ## Verify Clear button is visible and enabled	 P F
+        Failed Step: Perform "verify" on "visible" with value "true"
+        Specification: specs\buttons_tests.spec:50
+        Error Message: Page.evaluate: TypeError: Cannot read properties of null (reading 'verify')
+            at eval (eval at evaluate (:290:30), <anonymous>:1:10)
+            at UtilityScript.evaluate (<anonymous>:297:18)
+            at UtilityScript.<anonymous> (<anonymous>:1:44)
+        Stacktrace: 
+        Traceback (most recent call last):
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\executor.py", line 35, in execute_method
+            step.impl(*params)
+            ~~~~~~~~~^^^^^^^^^
+          File "D:\ai-exploratory-tester\gauge_project\step_impl\step_impl.py", line 277, in perform_action
+            _page.evaluate(f"el => el.{action}()", _page.query_selector(selector))
+            ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 8566, in evaluate
+            self._sync(
+            ~~~~~~~~~~^
+                self._impl_obj.evaluate(expression=expression, arg=mapping.to_impl(arg))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+            return task.result()
+                   ~~~~~~~~~~~^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_page.py", line 464, in evaluate
+            return await self._main_frame.evaluate(expression, arg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_frame.py", line 320, in evaluate
+            await self._channel.send(
+            ...<6 lines>...
+            )
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+            return await self._connection.wrap_api_call(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            ...<3 lines>...
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+            raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+        playwright._impl._errors.Error: Page.evaluate: TypeError: Cannot read properties of null (reading 'verify')
+            at eval (eval at evaluate (:290:30), <anonymous>:1:10)
+            at UtilityScript.evaluate (<anonymous>:297:18)
+            at UtilityScript.<anonymous> (<anonymous>:1:44)
+        
+  ## Verify Calculate button is visible and enabled	 P F
+        Failed Step: Perform "verify" on "visible" with value "true"
+        Specification: specs\buttons_tests.spec:59
+        Error Message: Page.evaluate: TypeError: Cannot read properties of null (reading 'verify')
+            at eval (eval at evaluate (:290:30), <anonymous>:1:10)
+            at UtilityScript.evaluate (<anonymous>:297:18)
+            at UtilityScript.<anonymous> (<anonymous>:1:44)
+        Stacktrace: 
+        Traceback (most recent call last):
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\executor.py", line 35, in execute_method
+            step.impl(*params)
+            ~~~~~~~~~^^^^^^^^^
+          File "D:\ai-exploratory-tester\gauge_project\step_impl\step_impl.py", line 277, in perform_action
+            _page.evaluate(f"el => el.{action}()", _page.query_selector(selector))
+            ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 8566, in evaluate
+            self._sync(
+            ~~~~~~~~~~^
+                self._impl_obj.evaluate(expression=expression, arg=mapping.to_impl(arg))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+            return task.result()
+                   ~~~~~~~~~~~^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_page.py", line 464, in evaluate
+            return await self._main_frame.evaluate(expression, arg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_frame.py", line 320, in evaluate
+            await self._channel.send(
+            ...<6 lines>...
+            )
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+            return await self._connection.wrap_api_call(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            ...<3 lines>...
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+            raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+        playwright._impl._errors.Error: Page.evaluate: TypeError: Cannot read properties of null (reading 'verify')
+            at eval (eval at evaluate (:290:30), <anonymous>:1:10)
+            at UtilityScript.evaluate (<anonymous>:297:18)
+            at UtilityScript.<anonymous> (<anonymous>:1:44)
+        
+  ## Verify keyboard accessibility of Sign In button	 F
+        Failed Step: Navigate to "https://www.calculator.net/my-account/sign-in.php"
+        Specification: specs\buttons_tests.spec:67
+        Error Message: Page.goto: Timeout 30000ms exceeded.
+        Call log:
+          - navigating to "https://www.calculator.net/my-account/sign-in.php", waiting until "networkidle"
+        
+        Stacktrace: 
+        Traceback (most recent call last):
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\executor.py", line 35, in execute_method
+            step.impl(*params)
+            ~~~~~~~~~^^^^^^^^^
+          File "D:\ai-exploratory-tester\gauge_project\step_impl\step_impl.py", line 132, in navigate_to
+            _page.goto(resolved, wait_until="networkidle", timeout=30000)
+            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 9054, in goto
+            self._sync(
+            ~~~~~~~~~~^
+                self._impl_obj.goto(
+                ^^^^^^^^^^^^^^^^^^^^
+                    url=url, timeout=timeout, waitUntil=wait_until, referer=referer
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                )
+                ^
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+            return task.result()
+                   ~~~~~~~~~~~^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_page.py", line 552, in goto
+            return await self._main_frame.goto(**locals_to_params(locals()))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_frame.py", line 153, in goto
+            await self._channel.send(
+                "goto", self._navigation_timeout, locals_to_params(locals())
+            )
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+            return await self._connection.wrap_api_call(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            ...<3 lines>...
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+            raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+        playwright._impl._errors.TimeoutError: Page.goto: Timeout 30000ms exceeded.
+        Call log:
+          - navigating to "https://www.calculator.net/my-account/sign-in.php", waiting until "networkidle"
+        
+        
+  ## Verify keyboard accessibility of Clear button	 P F
+        Failed Step: Perform "verify" on "tabindex" with value "0"
+        Specification: specs\buttons_tests.spec:77
+        Error Message: Page.evaluate: TypeError: Cannot read properties of null (reading 'verify')
+            at eval (eval at evaluate (:290:30), <anonymous>:1:10)
+            at UtilityScript.evaluate (<anonymous>:297:18)
+            at UtilityScript.<anonymous> (<anonymous>:1:44)
+        Stacktrace: 
+        Traceback (most recent call last):
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\executor.py", line 35, in execute_method
+            step.impl(*params)
+            ~~~~~~~~~^^^^^^^^^
+          File "D:\ai-exploratory-tester\gauge_project\step_impl\step_impl.py", line 277, in perform_action
+            _page.evaluate(f"el => el.{action}()", _page.query_selector(selector))
+            ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 8566, in evaluate
+            self._sync(
+            ~~~~~~~~~~^
+                self._impl_obj.evaluate(expression=expression, arg=mapping.to_impl(arg))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+            return task.result()
+                   ~~~~~~~~~~~^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_page.py", line 464, in evaluate
+            return await self._main_frame.evaluate(expression, arg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_frame.py", line 320, in evaluate
+            await self._channel.send(
+            ...<6 lines>...
+            )
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+            return await self._connection.wrap_api_call(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            ...<3 lines>...
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+            raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+        playwright._impl._errors.Error: Page.evaluate: TypeError: Cannot read properties of null (reading 'verify')
+            at eval (eval at evaluate (:290:30), <anonymous>:1:10)
+            at UtilityScript.evaluate (<anonymous>:297:18)
+            at UtilityScript.<anonymous> (<anonymous>:1:44)
+        
+  ## Verify keyboard accessibility of Calculate button	 P F
+        Failed Step: Perform "verify" on "tabindex" with value "0"
+        Specification: specs\buttons_tests.spec:86
+        Error Message: Page.evaluate: TypeError: Cannot read properties of null (reading 'verify')
+            at eval (eval at evaluate (:290:30), <anonymous>:1:10)
+            at UtilityScript.evaluate (<anonymous>:297:18)
+            at UtilityScript.<anonymous> (<anonymous>:1:44)
+        Stacktrace: 
+        Traceback (most recent call last):
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\executor.py", line 35, in execute_method
+            step.impl(*params)
+            ~~~~~~~~~^^^^^^^^^
+          File "D:\ai-exploratory-tester\gauge_project\step_impl\step_impl.py", line 277, in perform_action
+            _page.evaluate(f"el => el.{action}()", _page.query_selector(selector))
+            ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\sync_api\_generated.py", line 8566, in evaluate
+            self._sync(
+            ~~~~~~~~~~^
+                self._impl_obj.evaluate(expression=expression, arg=mapping.to_impl(arg))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+            return task.result()
+                   ~~~~~~~~~~~^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_page.py", line 464, in evaluate
+            return await self._main_frame.evaluate(expression, arg)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_frame.py", line 320, in evaluate
+            await self._channel.send(
+            ...<6 lines>...
+            )
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+            return await self._connection.wrap_api_call(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            ...<3 lines>...
+            )
+            ^
+          File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+            raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+        playwright._impl._errors.Error: Page.evaluate: TypeError: Cannot read properties of null (reading 'verify')
+            at eval (eval at evaluate (:290:30), <anonymous>:1:10)
+            at UtilityScript.evaluate (<anonymous>:297:18)
+            at UtilityScript.<anonymous> (<anonymous>:1:44)
+        
+
+# Dropdown Tests
+  ## Setup	 P
+  ## Verify Default Option for crilunit Dropdown	 P P P
+  ## Select Each Valid Option for crilunit Dropdown	 P
+        Error Message: Runner is not Alive
+        Stacktrace: 
+        
+
+        Failed Step: Select "crilunit" from "dropdown" dropdown
+        Specification: specs\dropdown_tests.spec:22
+        Error Message: error reading from server: read tcp 127.0.0.1:62667->127.0.0.1:62666: wsarecv: An existing connection was forcibly closed by the remote host.
+        Stacktrace: 
+        
+
+    Error Message: Runner is not Alive
+    Stacktrace: 
+    
+
+  Error Message: Runner is not Alive
+  Stacktrace: 
+  
+
+
+  Error Message: Runner is not Alive
+  Stacktrace: 
+  
+Successfully generated html-report to => D:\ai-exploratory-tester\gauge_project\reports\html-report\index.html
+
+Specifications:	4 executed	0 passed	4 failed	6 skipped
+Scenarios:	26 executed	8 passed	18 failed	4 skipped
+
+Total time taken: 6m53.324s
+Updates are available. Run `gauge update -c` for more info.

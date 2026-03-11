@@ -1,0 +1,15 @@
+Python: 3.13.6
+  Error Message: error reading from server: read tcp 127.0.0.1:60969->127.0.0.1:60968: wsarecv: An existing connection was forcibly closed by the remote host.
+  Stacktrace: 
+  
+  Error Message: Runner is not Alive
+  Stacktrace: 
+  
+Error occurred while waiting for runner process to finish.
+Error : exit status 1
+Successfully generated html-report to => D:\ai-exploratory-tester\gauge_project\reports\html-report\index.html
+
+Specifications:	0 executed	0 passed	0 failed	0 skipped
+Scenarios:	0 executed	0 passed	0 failed	0 skipped
+
+Total time taken: 36ms

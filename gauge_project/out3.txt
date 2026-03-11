@@ -1,0 +1,50 @@
+Traceback (most recent call last):
+File "C:\Users\user\AppData\Roaming\gauge\plugins\python\0.5.0\start.py", line 11, in <module>
+from getgauge import handlers, logger, processor
+File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\handlers.py", line 4, in <module>
+from getgauge import logger, processor
+File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\processor.py", line 3, in <module>
+from getgauge.executor import (create_execution_status_response,
+execute_method, run_hook)
+File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\executor.py", line 8, in <module>
+from getgauge.messages.messages_pb2 import ExecutionStatusResponse
+File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\getgauge\messages\messages_pb2.py", line 12, in <module>
+_runtime_version.ValidateProtobufRuntimeVersion(
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+_runtime_version.Domain.PUBLIC,
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+...<4 lines>...
+'messages.proto'
+^^^^^^^^^^^^^^^^
+)
+^
+File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\google\protobuf\runtime_version.py", line 106, in ValidateProtobufRuntimeVersion
+_ReportVersionError(
+~~~~~~~~~~~~~~~~~~~^
+'Detected mismatched Protobuf Gencode/Runtime major versions when'
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+f' loading {location}: gencode {gen_version} runtime {version}.'
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+f' Same major version is required. {error_prompt}'
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+)
+^
+File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\google\protobuf\runtime_version.py", line 50, in _ReportVersionError
+raise VersionError(msg)
+google.protobuf.runtime_version.VersionError: Detected mismatched Protobuf Gencode/Runtime major versions when loading messages.proto: gencode 6.31.1 runtime 5.29.5. Same major version is required. See Protobuf version guarantees at https://protobuf.dev/support/cross-version-runtime-guarantee.
+Error occurred while waiting for runner process to finish.
+Error : exit status 1
+Error ----------------------------------
+
+[Gauge]
+Failed to start gauge API: Error occurred while waiting for runner process to finish.
+Error : exit status 1
+
+Get Support ----------------------------
+	Docs:          https://docs.gauge.org
+	Bugs:          https://github.com/getgauge/gauge/issues
+	Chat:          https://github.com/getgauge/gauge/discussions
+
+Your Environment Information -----------
+	windows, 1.6.22, 7ea39af
+	html-report (4.4.0), python (0.5.0), screenshot (0.3.2)

@@ -1,0 +1,59 @@
+'"d:\ai-exploratory-tester\venv\Scripts\python.exe -m pip install getgauge==0.5.0"' is not recognized as an internal or external command,
+operable program or batch file.
+Traceback (most recent call last):
+File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\importlib\metadata\__init__.py", line 407, in from_name
+return next(iter(cls.discover(name=name)))
+StopIteration
+During handling of the above exception, another exception occurred:
+Traceback (most recent call last):
+File "C:\Users\user\AppData\Roaming\gauge\plugins\python\0.5.0\check_and_install_getgauge.py", line 36, in assert_versions
+getgauge_version = version('getgauge')
+File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\importlib\metadata\__init__.py", line 987, in version
+return distribution(distribution_name).version
+~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\importlib\metadata\__init__.py", line 960, in distribution
+return Distribution.from_name(distribution_name)
+~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\importlib\metadata\__init__.py", line 409, in from_name
+raise PackageNotFoundError(name)
+importlib.metadata.PackageNotFoundError: No package metadata was found for getgauge
+During handling of the above exception, another exception occurred:
+Traceback (most recent call last):
+File "C:\Users\user\AppData\Roaming\gauge\plugins\python\0.5.0\check_and_install_getgauge.py", line 44, in <module>
+assert_versions()
+~~~~~~~~~~~~~~~^^
+File "C:\Users\user\AppData\Roaming\gauge\plugins\python\0.5.0\check_and_install_getgauge.py", line 40, in assert_versions
+install_getgauge("getgauge=="+expected_gauge_version)
+~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "C:\Users\user\AppData\Roaming\gauge\plugins\python\0.5.0\check_and_install_getgauge.py", line 22, in install_getgauge
+check_output([" ".join(install_cmd)], shell=True)
+~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 472, in check_output
+return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+**kwargs).stdout
+^^^^^^^^^
+File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 577, in run
+raise CalledProcessError(retcode, process.args,
+output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['d:\\ai-exploratory-tester\\venv\\Scripts\\python.exe -m pip install getgauge==0.5.0']' returned non-zero exit status 1.
+Traceback (most recent call last):
+File "C:\Users\user\AppData\Roaming\gauge\plugins\python\0.5.0\start.py", line 9, in <module>
+import grpc
+ModuleNotFoundError: No module named 'grpc'
+Error occurred while waiting for runner process to finish.
+Error : exit status 1
+Error ----------------------------------
+
+[Gauge]
+Failed to start gauge API: Error occurred while waiting for runner process to finish.
+Error : exit status 1
+
+Get Support ----------------------------
+	Docs:          https://docs.gauge.org
+	Bugs:          https://github.com/getgauge/gauge/issues
+	Chat:          https://github.com/getgauge/gauge/discussions
+
+Your Environment Information -----------
+	windows, 1.6.22, 7ea39af
+	html-report (4.4.0), python (0.5.0), screenshot (0.3.2)

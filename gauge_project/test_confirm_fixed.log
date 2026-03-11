@@ -1,0 +1,227 @@
+﻿[ParseError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:18 Duplicate scenario definition 'Navigation Link: Home' found in the same specification => '## Navigation Link: Home'
+[ParseError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:25 Tags can be defined only once per scenario => 'tags: navigation, link, TC_NAV_008'
+Python: 3.13.6
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\buttons_tests.spec:15 Step implementation not found => 'Verify: Result'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\buttons_tests.spec:16 Step implementation not found => 'Verify that "The result should be displayed on the page"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\buttons_tests.spec:23 Step implementation not found => 'Verify: visible and enabled'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\buttons_tests.spec:24 Step implementation not found => 'Verify that "The button should be visible and enabled"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\buttons_tests.spec:31 Step implementation not found => 'Verify: accessible via keyboard'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\buttons_tests.spec:32 Step implementation not found => 'Verify that "The button should be accessible via keyboard"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\buttons_tests.spec:40 Step implementation not found => 'Verify: Sign In form'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\buttons_tests.spec:41 Step implementation not found => 'Verify that "The sign in form should be displayed"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\buttons_tests.spec:48 Step implementation not found => 'Verify: visible and enabled'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\buttons_tests.spec:49 Step implementation not found => 'Verify that "The button should be visible and enabled"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\buttons_tests.spec:56 Step implementation not found => 'Verify: accessible via keyboard'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\buttons_tests.spec:57 Step implementation not found => 'Verify that "The button should be accessible via keyboard"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\buttons_tests.spec:65 Step implementation not found => 'Verify: Calculator form'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\buttons_tests.spec:66 Step implementation not found => 'Verify that "The calculator form should be cleared"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\buttons_tests.spec:73 Step implementation not found => 'Verify: visible and enabled'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\buttons_tests.spec:74 Step implementation not found => 'Verify that "The button should be visible and enabled"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\buttons_tests.spec:81 Step implementation not found => 'Verify: accessible via keyboard'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\buttons_tests.spec:82 Step implementation not found => 'Verify that "The button should be accessible via keyboard"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\input_field_tests.spec:16 Step implementation not found => 'Verify: valid result'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\input_field_tests.spec:17 Step implementation not found => 'Verify that "The result should be displayed on the page"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\input_field_tests.spec:26 Step implementation not found => 'Verify: invalid input'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\input_field_tests.spec:27 Step implementation not found => 'Verify that "An error message should be displayed"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\input_field_tests.spec:35 Step implementation not found => 'Verify: required field'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\input_field_tests.spec:36 Step implementation not found => 'Verify that "An error message should be displayed"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\input_field_tests.spec:45 Step implementation not found => 'Verify: invalid input'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\input_field_tests.spec:46 Step implementation not found => 'Verify that "An error message should be displayed"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:14 Step implementation not found => 'Verify: Home'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:15 Step implementation not found => 'Verify that "Page should load without errors and display Home link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:22 Step implementation not found => 'Verify: Home'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:23 Step implementation not found => 'Verify that "Page should load without errors and display Home link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:30 Step implementation not found => 'Verify: Boat Loan Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:31 Step implementation not found => 'Verify that "Page should load without errors and display Boat Loan Calculator link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:38 Step implementation not found => 'Verify: Average Return Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:39 Step implementation not found => 'Verify that "Page should load without errors and display Average Return Calculator link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:46 Step implementation not found => 'Verify: Financial Calculators'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:47 Step implementation not found => 'Verify that "Page should load without errors and display Financial Calculators link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:54 Step implementation not found => 'Verify: Mortgage Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:55 Step implementation not found => 'Verify that "Page should load without errors and display Mortgage Calculator link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:62 Step implementation not found => 'Verify: Loan Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:63 Step implementation not found => 'Verify that "Page should load without errors and display Loan Calculator link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:70 Step implementation not found => 'Verify: Auto Loan Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:71 Step implementation not found => 'Verify that "Page should load without errors and display Auto Loan Calculator link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:78 Step implementation not found => 'Verify: Interest Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:79 Step implementation not found => 'Verify that "Page should load without errors and display Interest Calculator link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:86 Step implementation not found => 'Verify: Payment Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:87 Step implementation not found => 'Verify that "Page should load without errors and display Payment Calculator link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:94 Step implementation not found => 'Verify: Retirement Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:95 Step implementation not found => 'Verify that "Page should load without errors and display Retirement Calculator link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:102 Step implementation not found => 'Verify: Amortization Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:103 Step implementation not found => 'Verify that "Page should load without errors and display Amortization Calculator link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:110 Step implementation not found => 'Verify: Investment Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:111 Step implementation not found => 'Verify that "Page should load without errors and display Investment Calculator link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:118 Step implementation not found => 'Verify: Inflation Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:119 Step implementation not found => 'Verify that "Page should load without errors and display Inflation Calculator link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:126 Step implementation not found => 'Verify: Finance Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:127 Step implementation not found => 'Verify that "Page should load without errors and display Finance Calculator link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:134 Step implementation not found => 'Verify: Income Tax Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:135 Step implementation not found => 'Verify that "Page should load without errors and display Income Tax Calculator link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:142 Step implementation not found => 'Verify: Compound Interest Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:143 Step implementation not found => 'Verify that "Page should load without errors and display Compound Interest Calculator link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:150 Step implementation not found => 'Verify: Salary Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:151 Step implementation not found => 'Verify that "Page should load without errors and display Salary Calculator link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:158 Step implementation not found => 'Verify: Interest Rate Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:159 Step implementation not found => 'Verify that "Page should load without errors and display Interest Rate Calculator link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:166 Step implementation not found => 'Verify: Sales Tax Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:167 Step implementation not found => 'Verify that "Page should load without errors and display Sales Tax Calculator link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:174 Step implementation not found => 'Verify: Fitness and Health Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\navigation_tests.spec:175 Step implementation not found => 'Verify that "Page should load without errors and display Fitness and Health Calculator link"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\web_tests.spec:16 Step implementation not found => 'Verify: Loan Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\web_tests.spec:17 Step implementation not found => 'Verify that "Form should submit successfully"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\web_tests.spec:25 Step implementation not found => 'Verify: Please fill out the form completely.'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\web_tests.spec:26 Step implementation not found => 'Verify that "Form should display error message"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\web_tests.spec:34 Step implementation not found => 'Verify: test@example.com'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\web_tests.spec:35 Step implementation not found => 'Verify that "Email field should be populated with test data"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\web_tests.spec:43 Step implementation not found => 'Verify: Please enter a valid email address.'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\web_tests.spec:44 Step implementation not found => 'Verify that "Form should display error message"'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\web_tests.spec:54 Step implementation not found => 'Verify: Loan Calculator'
+[ValidationError] D:\ai-exploratory-tester\gauge_project\specs\web_tests.spec:55 Step implementation not found => 'Verify that "Form should submit successfully"'
+Add the following missing implementations to fix `Step implementation not found` errors.
+
+@step("Verify: Home")
+def czojfc():
+    assert False, "Add implementation code"
+
+@step("Verify that <The result should be displayed on the page>")
+def verify_that(arg1):
+    assert False, "Add implementation code"
+
+@step("Verify: Boat Loan Calculator")
+def szjgwk():
+    assert False, "Add implementation code"
+
+@step("Verify: Average Return Calculator")
+def tiicur():
+    assert False, "Add implementation code"
+
+@step("Verify: Financial Calculators")
+def snarec():
+    assert False, "Add implementation code"
+
+@step("Verify: Mortgage Calculator")
+def tymeub():
+    assert False, "Add implementation code"
+
+@step("Verify: Loan Calculator")
+def ygxsnp():
+    assert False, "Add implementation code"
+
+@step("Verify: Auto Loan Calculator")
+def fglovu():
+    assert False, "Add implementation code"
+
+@step("Verify: Interest Calculator")
+def xcavwi():
+    assert False, "Add implementation code"
+
+@step("Verify: Payment Calculator")
+def jkjflw():
+    assert False, "Add implementation code"
+
+@step("Verify: Retirement Calculator")
+def fvfcuw():
+    assert False, "Add implementation code"
+
+@step("Verify: Amortization Calculator")
+def nuando():
+    assert False, "Add implementation code"
+
+@step("Verify: Investment Calculator")
+def cextov():
+    assert False, "Add implementation code"
+
+@step("Verify: Inflation Calculator")
+def bxwifm():
+    assert False, "Add implementation code"
+
+@step("Verify: Finance Calculator")
+def vibfwn():
+    assert False, "Add implementation code"
+
+@step("Verify: Income Tax Calculator")
+def ihtvko():
+    assert False, "Add implementation code"
+
+@step("Verify: Compound Interest Calculator")
+def dskafy():
+    assert False, "Add implementation code"
+
+@step("Verify: Salary Calculator")
+def faarjl():
+    assert False, "Add implementation code"
+
+@step("Verify: Interest Rate Calculator")
+def mumbnb():
+    assert False, "Add implementation code"
+
+@step("Verify: Sales Tax Calculator")
+def apytqt():
+    assert False, "Add implementation code"
+
+@step("Verify: Fitness and Health Calculator")
+def pqcort():
+    assert False, "Add implementation code"
+
+@step("Verify: Please fill out the form completely.")
+def opkqny():
+    assert False, "Add implementation code"
+
+@step("Verify: test@example.com")
+def ycviiw():
+    assert False, "Add implementation code"
+
+@step("Verify: Please enter a valid email address.")
+def tvlkyu():
+    assert False, "Add implementation code"
+
+@step("Verify: Result")
+def utmasj():
+    assert False, "Add implementation code"
+
+@step("Verify: visible and enabled")
+def fzniec():
+    assert False, "Add implementation code"
+
+@step("Verify: accessible via keyboard")
+def bvqxtg():
+    assert False, "Add implementation code"
+
+@step("Verify: Sign In form")
+def keryli():
+    assert False, "Add implementation code"
+
+@step("Verify: Calculator form")
+def wrvzic():
+    assert False, "Add implementation code"
+
+@step("Verify: valid result")
+def xmcuhj():
+    assert False, "Add implementation code"
+
+@step("Verify: invalid input")
+def mmkisb():
+    assert False, "Add implementation code"
+
+@step("Verify: required field")
+def bsplaq():
+    assert False, "Add implementation code"
+
+# Buttons Tests
+  ## Setup	 P
+
+# Input Field Tests
+  ## Setup	 P
+
+# Web Tests
+  ## Setup	 P
+
+Successfully generated html-report to => D:\ai-exploratory-tester\gauge_project\reports\html-report\index.html
+
+Specifications:	4 executed	3 passed	1 failed	0 skipped
+Scenarios:	3 executed	3 passed	0 failed	18 skipped
+
+Total time taken: 5.768s
+Updates are available. Run `gauge update -c` for more info.

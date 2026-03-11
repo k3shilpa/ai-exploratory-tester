@@ -1,0 +1,7 @@
+[
+	"gauge",
+	"run",
+	"specs",
+	"--log-level",
+	"info"
+]
